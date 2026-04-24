@@ -59,7 +59,7 @@ export default function SiteHeader() {
       )}
     >
       <nav
-        className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 sm:px-8"
+        className="mx-auto flex h-full w-full max-w-7xl items-center justify-between p-5 sm:p-4"
         aria-label="Primary"
       >
         <Link href="/" className="group flex shrink-0 items-center gap-3">
@@ -76,7 +76,7 @@ export default function SiteHeader() {
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {navLinks.map((link) => {
             const active = isActivePath(pathname, link.href);
 
@@ -98,14 +98,14 @@ export default function SiteHeader() {
           })}
         </ul>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-3 lg:flex">
           <Button
             asChild
             variant="ghost"
             size="sm"
             className="rounded-xl px-4 text-slate-300 hover:bg-white/10 hover:text-white"
           >
-            <Link href="/contact">Masuk</Link>
+            <Link href="/contact">Hubungi Kami</Link>
           </Button>
 
           <Button
@@ -114,7 +114,7 @@ export default function SiteHeader() {
             className="h-max rounded-xl bg-linear-to-br from-sky-500 to-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-linear-to-br hover:from-sky-400 hover:to-blue-600"
           >
             <Link href="/services" className="inline-flex items-center gap-2">
-              Mulai Gratis
+              Jadwalkan Konsultasi
               <FaArrowRight aria-hidden="true" className="text-xs" />
             </Link>
           </Button>
@@ -125,7 +125,7 @@ export default function SiteHeader() {
           variant="ghost"
           size="icon-sm"
           onClick={() => setIsMenuOpen((prev) => !prev)}
-          className="rounded-lg text-slate-300 hover:bg-white/10 hover:text-white md:hidden"
+          className="rounded-lg text-slate-300 hover:bg-white/10 hover:text-white lg:hidden"
           aria-label="Toggle menu"
           aria-controls="mobile-menu"
           aria-expanded={isMenuOpen}
@@ -142,7 +142,7 @@ export default function SiteHeader() {
       <div
         id="mobile-menu"
         className={cn(
-          "mobile-menu-panel md:hidden",
+          "mobile-menu-panel lg:hidden",
           isMenuOpen ? "mobile-menu-panel-open" : "mobile-menu-panel-closed"
         )}
       >
@@ -177,7 +177,7 @@ export default function SiteHeader() {
               className="h-auto rounded-xl border-white/15 bg-transparent px-4 py-3 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white"
             >
               <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
-                Masuk
+                Hubungi Kami
               </Link>
             </Button>
 
@@ -191,7 +191,7 @@ export default function SiteHeader() {
                 onClick={() => setIsMenuOpen(false)}
                 className="inline-flex items-center justify-center gap-2"
               >
-                Mulai Gratis - Gratis Selamanya
+                Jadwalkan Konsultasi
                 <FaArrowRight aria-hidden="true" className="text-xs" />
               </Link>
             </Button>

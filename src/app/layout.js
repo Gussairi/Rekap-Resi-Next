@@ -1,6 +1,6 @@
 import { Instrument_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import SiteHeader from "@/components/site-header";
+import SiteHeader from "@/components/layout/site-header";
 
 const instrumentSans = Instrument_Sans({
   variable: "--font-instrument-sans",
@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-screen bg-slate-50 text-slate-900">
         <SiteHeader />
-        <main className="pt-20">{children}</main>
+        <main className="">{children}</main>
       </body>
     </html>
   );
