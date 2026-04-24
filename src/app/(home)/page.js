@@ -130,7 +130,7 @@ export default function HomePage() {
               >
                 <div className="flex items-center gap-4">
                   <p className="text-2xl font-black text-sky-700">{metric.value}</p>
-                  <p className="text-s text-wrap text-slate-500">{metric.label}</p>
+                  <p className="text-sm text-wrap text-slate-500">{metric.label}</p>
                 </div>
               </article>
             );
@@ -266,7 +266,7 @@ export default function HomePage() {
               href="/about"
               className="inline-flex w-full items-center justify-center rounded-2xl border border-white/20 bg-white/5 px-8 py-4 text-sm font-semibold text-slate-100 sm:w-auto"
             >
-              About Us
+              Tentang Kami
             </Link>
           </div>
         </div>

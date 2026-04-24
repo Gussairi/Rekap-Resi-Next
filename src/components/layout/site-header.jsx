@@ -12,7 +12,7 @@ const navLinks = [
   { href: "/services", label: "Layanan" },
   { href: "/about", label: "Tentang" },
   { href: "/contact", label: "Kontak" },
-  { href: "/experimental", label: "Eksperimental" },
+  { href: "/blog", label: "Blog" },
 ];
 
 function isActivePath(pathname, href) {
