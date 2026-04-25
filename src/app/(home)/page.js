@@ -1,3 +1,4 @@
+import { Badge } from "@/components/ui/badge";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -50,12 +51,12 @@ const trustMetrics = [
 export default function HomePage() {
   return (
     <div>
-      <section className="bg-linear-to-b from-slate-900 to-blue-950 pb-20 pt-28 min-h-svh flex items-center">
+      <section className="min-h-svh flex items-center bg-linear-to-b from-slate-950 via-slate-900 to-blue-950 pb-20 pt-28">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:items-center">
           <article>
-            <p className="inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-2 text-xs font-semibold text-sky-100">
+            <Badge variant="secondary" className="inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-4 text-xs font-semibold text-sky-100">
               Company Profile
-            </p>
+            </Badge>
 
             <h1 className="mt-6 text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
               Solusi Digital Bisnis
@@ -186,9 +187,9 @@ export default function HomePage() {
       <section className="bg-white py-20" aria-labelledby="about-preview-title">
         <div className="mx-auto grid w-full max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[1.2fr_1fr]">
           <article>
-            <p className="inline-flex rounded-full bg-sky-100 px-4 py-1.5 text-xs font-semibold text-sky-700">
+            <Badge className="inline-flex rounded-full bg-sky-100 px-4 py-3 text-xs font-semibold text-sky-700">
               Tentang Kami
-            </p>
+            </Badge>
             <h2 id="about-preview-title" className="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">
               Tim yang fokus pada hasil bisnis, bukan hanya output teknis
             </h2>
