@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 const navLinks = [
   { href: "/", label: "Beranda" },
-  { href: "/services", label: "Layanan" },
+  { href: "/service", label: "Layanan" },
   { href: "/about", label: "Tentang" },
   { href: "/contact", label: "Kontak" },
   { href: "/blog", label: "Blog" },
@@ -113,7 +113,7 @@ export default function SiteHeader() {
             size="sm"
             className="h-max rounded-xl bg-linear-to-br from-sky-500 to-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-linear-to-br hover:from-sky-400 hover:to-blue-600"
           >
-            <Link href="/services" className="inline-flex items-center gap-2">
+            <Link href="/service" className="inline-flex items-center gap-2">
               Jadwalkan Konsultasi
               <FaArrowRight aria-hidden="true" className="text-xs" />
             </Link>
@@ -187,7 +187,7 @@ export default function SiteHeader() {
               className="h-auto rounded-xl bg-linear-to-br from-sky-500 to-blue-700 px-4 py-3 text-sm font-semibold text-white hover:bg-linear-to-br hover:from-sky-500 hover:to-blue-700"
             >
               <Link
-                href="/services"
+                href="/service"
                 onClick={() => setIsMenuOpen(false)}
                 className="inline-flex items-center justify-center gap-2"
               >

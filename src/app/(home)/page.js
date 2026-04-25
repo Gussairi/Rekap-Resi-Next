@@ -54,10 +54,9 @@ export default function HomePage() {
       <section className="min-h-svh flex items-center bg-linear-to-b from-slate-950 via-slate-900 to-blue-950 pb-20 pt-28">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:items-center">
           <article>
-            <Badge variant="secondary" className="inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-4 text-xs font-semibold text-sky-100">
+            <Badge className="inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-4 text-xs font-semibold text-sky-100">
               Company Profile
             </Badge>
-
             <h1 className="mt-6 text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
               Solusi Digital Bisnis
               <span className="text-sky-300">
@@ -83,7 +82,7 @@ export default function HomePage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/services"
+                href="/service"
                 className="inline-flex items-center rounded-2xl bg-sky-600 px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-slate-900/20 transition-colors hover:bg-sky-500"
               >
                 Lihat Layanan
@@ -117,6 +116,17 @@ export default function HomePage() {
                 className="h-80 w-full object-cover lg:h-105"
               />
             </figure>
+            <figcaption className="mt-2 text-center text-xs italic text-slate-300">
+              sumber foto:{" "}
+              <a
+                href="https://www.freepik.com/premium-photo/marketing-analysis-sales-performance-team-business-meeting-concept_1287904.htm#from_element=cross_selling__photo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sky-400 hover:text-sky-500"
+              >
+                Freepik
+              </a>
+            </figcaption>
           </aside>
         </div>
       </section>
@@ -175,7 +185,7 @@ export default function HomePage() {
 
           <div className="mt-10 text-center">
             <Link
-              href="/services"
+              href="/service"
               className="inline-flex items-center rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 hover:border-slate-400"
             >
               Lihat Semua Layanan

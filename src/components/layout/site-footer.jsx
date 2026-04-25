@@ -4,7 +4,7 @@ import { MdLocationPin, MdMail } from "react-icons/md";
 const companyLinks = [
   { href: "/", label: "Beranda" },
   { href: "/about", label: "Tentang Kami" },
-  { href: "/services", label: "Layanan" },
+  { href: "/service", label: "Layanan" },
   { href: "/contact", label: "Kontak" },
 ];
 
