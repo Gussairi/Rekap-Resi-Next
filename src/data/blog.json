@@ -1,0 +1,87 @@
+[
+	{
+		"id": "local-001",
+		"slug": "optimasi-dashboard-operasional-resi",
+		"title": "Optimasi Dashboard Operasional Resi untuk Tim Gudang",
+		"excerpt": "Langkah praktis menyusun dashboard harian yang membantu tim gudang membaca bottleneck pengiriman lebih cepat.",
+		"content": [
+			"Tim gudang sering menerima data status kirim dalam volume besar. Tantangan utamanya bukan kekurangan data, tetapi kesulitan memilah status prioritas dalam waktu singkat.",
+			"Mulailah dari tiga metrik utama: jumlah resi pending, rata-rata waktu update status, dan rasio pengiriman yang memerlukan follow up manual. Ketiganya sudah cukup untuk membaca kondisi operasional harian.",
+			"Dashboard sebaiknya menampilkan daftar exception yang bisa langsung ditindak, bukan sekadar grafik. Dengan pendekatan ini, supervisor dapat mengarahkan tim ke kasus paling mendesak pada awal shift.",
+			"Setelah dashboard berjalan stabil, tambahkan metrik lanjutan seperti performa per kurir dan tren mingguan untuk kebutuhan evaluasi manajemen."
+		],
+		"author": "Tim Rekap Resi",
+		"publishedAt": "2026-03-12T08:10:00.000Z",
+		"readingTime": 6,
+		"tags": ["operasional", "dashboard", "logistik"],
+		"coverImage": "/images/business-people-discussing-financial-plan.jpg"
+	},
+	{
+		"id": "local-002",
+		"slug": "strategi-validasi-data-resi-sebelum-sinkron",
+		"title": "Strategi Validasi Data Resi Sebelum Sinkron ke Sistem Inti",
+		"excerpt": "Checklist validasi yang bisa menurunkan error sinkronisasi dan mencegah duplikasi data pengiriman.",
+		"content": [
+			"Validasi awal adalah lapisan perlindungan paling murah untuk mencegah masalah operasional yang mahal. Pastikan format nomor resi, tanggal kirim, dan kode tujuan sesuai standar sebelum proses sinkronisasi dijalankan.",
+			"Pisahkan proses validasi menjadi dua tahap: validasi struktur data dan validasi bisnis. Validasi struktur memastikan bentuk data benar, sedangkan validasi bisnis memastikan data masuk akal terhadap aturan operasional.",
+			"Gunakan laporan exception yang mudah dibaca oleh tim non teknis. Dengan begitu, perbaikan data bisa dilakukan lebih cepat tanpa harus menunggu intervensi developer.",
+			"Ketika exception sudah stabil, Anda dapat menambahkan auto-correction untuk kasus berulang agar beban manual tim operasional berkurang signifikan."
+		],
+		"author": "Nisa Putri",
+		"publishedAt": "2026-02-21T05:45:00.000Z",
+		"readingTime": 5,
+		"tags": ["data-quality", "integrasi", "resi"],
+		"coverImage": "/images/3-people.jpg"
+	},
+	{
+		"id": "local-003",
+		"slug": "membaca-tren-keterlambatan-pengiriman-mingguan",
+		"title": "Membaca Tren Keterlambatan Pengiriman Mingguan dengan Data Ringkas",
+		"excerpt": "Cara membuat laporan mingguan yang ringkas tetapi tetap cukup kuat untuk pengambilan keputusan.",
+		"content": [
+			"Laporan mingguan tidak harus panjang. Cukup tampilkan perbandingan target versus realisasi, rute dengan keterlambatan tertinggi, dan tiga penyebab dominan berdasarkan data lapangan.",
+			"Visualisasi yang baik harus membantu tim melihat pergeseran pola, bukan hanya angka absolut. Soroti perubahan yang paling signifikan dari minggu sebelumnya agar diskusi lebih terarah.",
+			"Tambahkan konteks kualitatif dari tim lapangan supaya data lebih mudah ditindaklanjuti oleh manajemen. Kombinasi data kuantitatif dan catatan operasional biasanya memberi insight terbaik.",
+			"Laporan yang konsisten formatnya akan mempercepat rapat evaluasi karena semua pihak membaca indikator yang sama dari waktu ke waktu."
+		],
+		"author": "Ari Kurniawan",
+		"publishedAt": "2026-01-30T03:20:00.000Z",
+		"readingTime": 7,
+		"tags": ["analytics", "sla", "monitoring"],
+		"coverImage": "/images/team-business-meeting.jpg"
+	},
+	{
+		"id": "local-004",
+		"slug": "desain-alert-prioritas-untuk-customer-support",
+		"title": "Desain Alert Prioritas untuk Tim Customer Support",
+		"excerpt": "Menyusun skema alert yang membuat tiket kritis diproses lebih cepat tanpa membuat tim kewalahan.",
+		"content": [
+			"Tidak semua tiket membutuhkan respons dengan SLA yang sama. Klasifikasikan tiket berdasarkan dampak pelanggan, nilai transaksi, dan lama keterlambatan pengiriman.",
+			"Alert sebaiknya tidak hanya berbentuk notifikasi, tetapi juga disertai rekomendasi aksi berikutnya. Ini membantu agent mengambil keputusan cepat tanpa mencari konteks terlalu lama.",
+			"Evaluasi alert fatigue setiap dua minggu. Jika terlalu banyak alert berprioritas tinggi, berarti aturan prioritas perlu disesuaikan agar sinyal penting tetap terlihat.",
+			"Ketika skema prioritas matang, tingkat resolusi first response biasanya meningkat karena agent menerima konteks yang lebih jelas sejak awal."
+		],
+		"author": "Dewi Laras",
+		"publishedAt": "2025-12-18T10:00:00.000Z",
+		"readingTime": 6,
+		"tags": ["support", "alerting", "workflow"],
+		"coverImage": "/images/business-people-discussing-financial-plan.jpg"
+	},
+	{
+		"id": "local-005",
+		"slug": "panduan-quick-audit-proses-pelacakan-resi",
+		"title": "Panduan Quick Audit Proses Pelacakan Resi",
+		"excerpt": "Checklist audit singkat untuk mengecek kesehatan proses tracking tanpa menunggu audit tahunan.",
+		"content": [
+			"Quick audit dapat dilakukan dalam waktu kurang dari satu hari kerja jika cakupannya jelas. Fokuskan pada integritas data, konsistensi status, dan kecepatan pembaruan informasi ke pelanggan.",
+			"Bandingkan sampel data antar sistem untuk menemukan gap sinkronisasi. Perbedaan kecil yang dibiarkan berulang biasanya berkembang menjadi isu operasional besar.",
+			"Dokumentasikan temuan dalam format action log dengan pemilik tugas dan tenggat yang jelas. Audit akan bernilai jika hasilnya langsung menggerakkan perbaikan proses.",
+			"Lakukan audit ringan secara berkala agar tim terbiasa menjaga kualitas alur tracking tanpa menunggu masalah membesar."
+		],
+		"author": "Fajar Rahman",
+		"publishedAt": "2025-11-05T07:15:00.000Z",
+		"readingTime": 5,
+		"tags": ["audit", "tracking", "quality"],
+		"coverImage": "/images/3-people.jpg"
+	}
+]

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FaArrowRight, FaBars, FaBox, FaTimes } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -25,6 +25,7 @@ function isActivePath(pathname, href) {
 
 export default function SiteHeader() {
   const pathname = usePathname();
+  const headerRef = useRef(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -47,15 +48,47 @@ export default function SiteHeader() {
     };
   }, [isMenuOpen]);
 
-  const headerSolid = isScrolled || isMenuOpen;
+  useEffect(() => {
+    const headerElement = headerRef.current;
+
+    if (!headerElement) {
+      return;
+    }
+
+    const updateHeaderHeight = () => {
+      const headerHeight = Math.ceil(headerElement.getBoundingClientRect().height);
+      document.documentElement.style.setProperty(
+        "--site-header-height",
+        `${headerHeight}px`
+      );
+    };
+
+    updateHeaderHeight();
+
+    let resizeObserver;
+
+    if (typeof ResizeObserver !== "undefined") {
+      resizeObserver = new ResizeObserver(updateHeaderHeight);
+      resizeObserver.observe(headerElement);
+    }
+
+    window.addEventListener("resize", updateHeaderHeight, { passive: true });
+
+    return () => {
+      window.removeEventListener("resize", updateHeaderHeight);
+      resizeObserver?.disconnect();
+    };
+  }, []);
+
+  const headerElevated = isScrolled || isMenuOpen;
 
   return (
     <header
+      ref={headerRef}
       className={cn(
-        "site-nav-enter fixed inset-x-0 top-0 z-50 border-b transition-all duration-500",
-        headerSolid
-          ? "border-white/10 bg-slate-950/90 shadow-[0_20px_50px_-35px_rgba(2,6,23,0.95)] backdrop-blur-xl"
-          : "border-transparent bg-transparent"
+        "site-nav-enter sticky inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-950/95 backdrop-blur-xl transition-all duration-500",
+        headerElevated &&
+          "shadow-[0_20px_50px_-35px_rgba(2,6,23,0.95)]"
       )}
     >
       <nav
@@ -69,7 +102,7 @@ export default function SiteHeader() {
           <span
             className={cn(
               "text-base font-bold tracking-tight transition-colors duration-300",
-              headerSolid ? "text-white" : "text-slate-100"
+              headerElevated ? "text-white" : "text-slate-100"
             )}
           >
             Rekap Resi

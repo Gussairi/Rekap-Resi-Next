@@ -131,7 +131,7 @@ export const metadata = {
 export default function ServicePage() {
   return (
     <div className="bg-slate-50">
-      <section className="min-h-svh flex items-center bg-linear-to-b from-slate-950 via-slate-900 to-blue-950 pb-20 pt-28">
+      <section className="min-h-screen-minus-header flex items-center bg-linear-to-b from-slate-950 via-slate-900 to-blue-950 pb-20 pt-28">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
           <article className="relative z-10">
             <Badge className="inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-4 text-xs font-semibold text-sky-100">
