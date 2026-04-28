@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { FaArrowRight, FaBars, FaBox, FaTimes } from "react-icons/fa";
+import { FaArrowRight, FaBars, FaTimes } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 const navLinks = [
   { href: "/", label: "Beranda" },
@@ -96,8 +97,8 @@ export default function SiteHeader() {
         aria-label="Primary"
       >
         <Link href="/" className="group flex shrink-0 items-center gap-3">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-linear-to-br from-sky-500 to-blue-700 text-xs font-extrabold text-white shadow-lg shadow-blue-900/30">
-            <FaBox aria-hidden="true" className="text-sm" />
+          <span className="grid h-9 w-9 place-items-center rounded-xl bg-linear-to-br from-sky-500 to-blue-700 shadow-lg shadow-blue-900/30">
+            <Image src="/icon.svg" alt="Rekap Resi Logo" width={48} height={48} className="h-5 w-5" />
           </span>
           <span
             className={cn(
